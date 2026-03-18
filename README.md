@@ -1,16 +1,18 @@
-## Hi there 👋
+👩‍💻 Olá, eu sou a Barbara!
 
-<!--
-**BarMacedo/BarMacedo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Tecnologia da Informação  
+💻 Buscando oportunidade Home Office  
+🚀 Foco em Suporte Técnico e Assistente Virtual  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Em desenvolvimento
+- Informática básica
+- Suporte técnico
+- Atendimento ao cliente
+- Ferramentas digitais
+
+🎯 Objetivo
+Conquistar minha primeira oportunidade na área de TI trabalhando remotamente.
+
+ 📫 Contato
+(https://www.linkedin.com/in/barbara-santana-macedo-silva-598233158/)
